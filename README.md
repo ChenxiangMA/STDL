@@ -1,5 +1,5 @@
 # STDL
-This repo contains the PyTorch implementation of the paper: Spatio-Temporal Decoupled Learning for Spiking Neural Networks.
+This repo contains the PyTorch implementation of the paper: [Spatio-Temporal Decoupled Learning for Spiking Neural Networks](https://arxiv.org/abs/2506.01117).
 
 ## Usage
 ### Dependencies
